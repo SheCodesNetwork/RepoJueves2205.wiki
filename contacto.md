@@ -1,4 +1,4 @@
-* ##Página de contacto:
+* ## Página de contacto:
 * facebook.com/IRT.UPJR/
 * www.upjr.edu.mx
 
